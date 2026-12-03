@@ -1,5 +1,1159 @@
 [
   {
+    "id": "CVE-2026-141872",
+    "issues": [
+      "573288374"
+    ],
+    "impacts": [
+      "Buffer overflow in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/chromium/deps/icu/+/d3c612f4414600bd06a68db89944df130b5bc248"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/chromium/deps/icu/+/8792975"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141733",
+    "issues": [
+      "561995888"
+    ],
+    "impacts": [
+      "Buffer overflow in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/6d9be3dbe356bb88415314d38d2548dbf2631c47"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8744594"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141781",
+    "issues": [
+      "576333024"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/8bc5c68223c579c65b30a0563aa2ec863135e7fc"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8663232"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141866",
+    "issues": [
+      "577314726"
+    ],
+    "impacts": [
+      "Security issue in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/740f16ea2382b74c8ad7b1b7c9b7411ba1de54c0"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8793428"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141716",
+    "issues": [
+      "577323082"
+    ],
+    "impacts": [
+      "Memory corruption in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/d4f0bef5aa05b6d388037b5c7ccf4ccb6e7ead0b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8727409"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141818",
+    "issues": [
+      "577336108"
+    ],
+    "impacts": [
+      "Missing authorization in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/22b52dec6db7a2014b671bd447028d3f39634583",
+      "https://chromium.googlesource.com/v8/v8/+/65c72104ea9cc242018ef3204c21d1930dad3e84"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8716448",
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8774248"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141754",
+    "issues": [
+      "577558169"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/cf5e6ef69ea98a202736549d8443321896d49087"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8722597"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141814",
+    "issues": [
+      "578667301"
+    ],
+    "impacts": [
+      "Buffer overflow in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/eaa0a11c9f6bec221c63e49a677b450455e30a0a"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8757412"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141822",
+    "issues": [
+      "580853040"
+    ],
+    "impacts": [
+      "Out of bounds read in Cache"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/9fbf1131a9a32380d9d75c3833573f8ed69d3148"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8726387"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141749",
+    "issues": [
+      "580857997"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/1647b6e2f1d4ad86e67682ad5c778c02567354be"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8726930"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141895",
+    "issues": [
+      "581561827"
+    ],
+    "impacts": [
+      "Code injection in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/14a5145e4f07476229c1783d173c348834512f52"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8816893"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141776",
+    "issues": [
+      "581962456"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/d560c735c7e1335619dc28c2e1fb1105d13bd78d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8815244"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141902",
+    "issues": [
+      "583479274"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/b30c1cdb7fab58961fd40b6b9ef7f373a9d7a568"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8816183"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141780",
+    "issues": [
+      "584005343"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/1a212144511ec667e0eab45db3b0f6ff7ef311f4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8797948"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141748",
+    "issues": [
+      "585614985"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/cb621e4b70a91baed713ce5b07e970ddf3f76573"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8815048"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141789",
+    "issues": [
+      "585624821"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/9bbff6a346ee13f1f0a0f9c1182eae567328cc5c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8820768"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141791",
+    "issues": [
+      "585624823"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/b2343687a3959b509bffdf462b9bb071d60f54f2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8856283"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141792",
+    "issues": [
+      "585624824"
+    ],
+    "impacts": [
+      "Out of bounds read in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/686ea5103e7c44963130d7b129507daa59e6be38"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8822489"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141793",
+    "issues": [
+      "585624825"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/33cdb11f68893281913768cdd81aceea14f11a7d"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8831147"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141795",
+    "issues": [
+      "585624828"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/352e9c46c2ba28caacfc9aa3164ab9cd442d0382"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8827538"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141798",
+    "issues": [
+      "585624832"
+    ],
+    "impacts": [
+      "Buffer overflow in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/e1b2c1bc740a9f9f23d4d9e8bb2d7f6a1412d8c8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8815243"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141693",
+    "issues": [
+      "585625640"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/b3d0c76a11ef735d758d68dcfb0eba741f478cb5"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8814782"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141695",
+    "issues": [
+      "585625642"
+    ],
+    "impacts": [
+      "Out of bounds read in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/a0f2c9f8c33a166b9ed6580abb8fe08bb5dd0ff6"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8830267"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141697",
+    "issues": [
+      "585625644"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/a7644692f02377e1d10a96a6d24dcdef479b4bd5"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8815047"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141901",
+    "issues": [
+      "586978794"
+    ],
+    "impacts": [
+      "Improper state validation in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/4730342d6976f2f53d29be33108f6ca769f646e2"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8871748"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141682",
+    "issues": [
+      "587035145"
+    ],
+    "impacts": [
+      "Type confusion in Sources"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/a5a56b767394ba5820a6f8864b6261048f078c90"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8870345"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141867",
+    "issues": [
+      "587040688"
+    ],
+    "impacts": [
+      "Type confusion in Turbolev"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/b9c28af54cafe2b90755c5d8a36859b1edd5543b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8824474"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141854",
+    "issues": [
+      "587455884"
+    ],
+    "impacts": [
+      "Incorrect authorization in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/83e9c391a7a7f66ddc7d0518cff0a34654af1694"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8837774"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141838",
+    "issues": [
+      "589433702"
+    ],
+    "impacts": [
+      "Type confusion in Sources"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/eb88dd314f86162be705af092293f188f455c0b4"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8853539"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141813",
+    "issues": [
+      "589436704"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/a4519032bd11ce644bf9b677eae643c630e27a9b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8871846"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141850",
+    "issues": [
+      "590127500"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/1344a52aeaec26ca151586e9f8d08517e0997235"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8859949"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141862",
+    "issues": [
+      "590253989"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/8a6bd48d9102004767572d8b9af318a5d3470219"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8856121"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141703",
+    "issues": [
+      "580248117"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/1fe7d7f83dee5af7a630f84e2e6839687ee6d6e8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8757272"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141876",
+    "issues": [
+      "581085117"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/63841e8e21919d9c385d11d135525c4221da460b"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8754041"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141767",
+    "issues": [
+      "581085888"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/93d66d3b6f45807fe17bbacbfcbf0cc4869aac19"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8725887"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141821",
+    "issues": [
+      "581436208"
+    ],
+    "impacts": [
+      "Race condition in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/ba30a6874491053ac53344e365117e3b0042786c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8776111"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141768",
+    "issues": [
+      "581560002"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/30ec9a072114fa17e28115c7b6aaf133ad82d8a6"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8814599"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141905",
+    "issues": [
+      "581561328"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/3c9db0ff53a2971db6a7d23a4fa3a61d0bba908f"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8814716"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141730",
+    "issues": [
+      "581561962"
+    ],
+    "impacts": [
+      "Race condition in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/d9eaf4ce29e40d10c2144ef23ee3b42d95569068"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8742792"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141828",
+    "issues": [
+      "581676353"
+    ],
+    "impacts": [
+      "Out of bounds read in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/0a81625b982aadde60b271e60fb2193e3f211a50"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8781202"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141846",
+    "issues": [
+      "581678461"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/b6ed6a18abad7e434ca484c0b92b7aab70413a75"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8762631"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141865",
+    "issues": [
+      "582140839"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/37455befd58007f7c5cf35ee47254d15296299cd"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8817010"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141812",
+    "issues": [
+      "582143775"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/4ceea889f48a0f34dd2f6d757da8425b9064a5b1",
+      "https://chromium.googlesource.com/v8/v8/+/9d6d33c4c46b0c7dc111fd9d31697ba315de5fa7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8794329",
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8775159"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141886",
+    "issues": [
+      "582801359"
+    ],
+    "impacts": [
+      "Type confusion in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/8a0c2b79b2757d808802e2176ba1da6df990c0d6"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8824405"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141852",
+    "issues": [
+      "582863246"
+    ],
+    "impacts": [
+      "Integer overflow in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/3b7df01dbd59ee28b49abc5272a37d051ab751ed"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8796152"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141735",
+    "issues": [
+      "582865524"
+    ],
+    "impacts": [
+      "Use after free in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/27730a568cc152f235bf559f0dc1e2615657b349"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8775950"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141773",
+    "issues": [
+      "585869521"
+    ],
+    "impacts": [
+      "Out of bounds write in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/5796f2ed1d48aac0573c43f55dbc6107823a76c7"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8826195"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141696",
+    "issues": [
+      "586878505"
+    ],
+    "impacts": [
+      "Missing authorization in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/602aeed99c41db1cf558c7737aa5a0f9aa616b58"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8837547"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141770",
+    "issues": [
+      "587212489"
+    ],
+    "impacts": [
+      "Concurrent execution using shared resource with improper synchronization in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/f81569975bb7010df64416248671865cb355ffb8"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8836769"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-141824",
+    "issues": [
+      "576957750"
+    ],
+    "impacts": [
+      "Uninitialized resource in V8"
+    ],
+    "itw": false,
+    "commits": [
+      "https://chromium.googlesource.com/v8/v8/+/f4563ea8072a3f552d395236b3fb46ae4c39465c"
+    ],
+    "references": [
+      "https://chromium-review.googlesource.com/c/v8/v8/+/8669920"
+    ],
+    "releases": [
+      {
+        "name": "Chrome 158.0.8127.107/.108 - 2026-12-01",
+        "date": "2026-12-01",
+        "advisory": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-131042",
     "issues": [
       "573263262"
